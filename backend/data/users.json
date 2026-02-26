@@ -1,0 +1,3 @@
+[
+  { "id": 1, "username": "johndoe", "email": "john@neonmusic.com", "playlists": [1,2], "settings": { "autoplay": true, "crossfade": false, "volume": 80, "dark": true, "neonGlow": true } }
+]

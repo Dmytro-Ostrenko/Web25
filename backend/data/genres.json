@@ -1,0 +1,7 @@
+[
+  { "id": 1, "name": "Rock", "icon": "guitar" },
+  { "id": 2, "name": "Jazz", "icon": "drum" },
+  { "id": 3, "name": "Pop", "icon": "headphones" },
+  { "id": 4, "name": "Electronic", "icon": "heartbeat" },
+  { "id": 5, "name": "Classical", "icon": "star" }
+]

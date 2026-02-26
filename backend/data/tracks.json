@@ -1,0 +1,6 @@
+[
+  { "id": 1, "title": "Neon Nights", "artist": "Synthwave Dream", "artwork": "/art/neon.jpg", "duration": 210 },
+  { "id": 2, "title": "Night Runner", "artist": "Cyber Pulse", "artwork": "/art/night.jpg", "duration": 200 },
+  { "id": 3, "title": "Electric Dreams", "artist": "Retro Future", "artwork": "/art/electric.jpg", "duration": 230 },
+  { "id": 4, "title": "Synth Escape", "artist": "Nightwave", "artwork": "/art/synth.jpg", "duration": 220 }
+]
